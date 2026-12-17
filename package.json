@@ -1,0 +1,39 @@
+{
+  "name": "samvidhan",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test tests/*.test.ts",
+    "lint": "oxlint .",
+    "ingest": "python3 scripts/ingest.py",
+    "index-citations": "python3 scripts/index_citations.py",
+    "evaluate": "python3 scripts/evaluate.py",
+    "audit:browser": "node scripts/browser-audit.mjs"
+  },
+  "dependencies": {
+    "@desert-ant-labs/voz": "^7.0.1",
+    "clsx": "^2.1.1",
+    "framer-motion": "^15.0.3",
+    "next": "^16.5.2",
+    "onnxruntime-web": "^1.31.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwind-merge": "^3.7.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "axe-core": "^4.14.1",
+    "oxlint": "^1.98.0",
+    "playwright": "^1.66.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2"
+  }
+}

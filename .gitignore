@@ -1,0 +1,36 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+test-results/
+playwright-report/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# OS, logs and caches
+.DS_Store
+*.log
+*.tsbuildinfo
+.oxlintcache
+.eslintcache
+.vercel/
+
+# Raw source PDFs: large, and reproducible through scripts/ingest.py
+data/corpus/raw/*
+!data/corpus/raw/.gitkeep
+
+# Generated evaluation artifacts (the summary lives in docs/EVALUATION.md)
+docs/evaluation-results/q*.json
+docs/evaluation-results/blind-key.json
+docs/browser-audit.json
+
+# Working notes that are not part of the published repository
+content/technical-blog.md
+content/x-thread.md
+content/linkedin-post.md

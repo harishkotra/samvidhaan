@@ -1,0 +1,61 @@
+{
+  "documents": [
+    {
+      "documentId": "constitution-of-india",
+      "originalFilename": "constitution-of-india-2026.pdf",
+      "sha256": "c2e0f5f7a670d362038190d6792a688a37c25b3918b62f924cb7fe7444ae2608",
+      "characters": 861929,
+      "pages": 402,
+      "ingestedAt": "2026-12-16T06:46:59+00:00",
+      "textPath": "corpus/constitution-of-india.txt",
+      "title": "The Constitution of India (2026 edition)",
+      "institution": "Government of India \u00b7 Ministry of Law and Justice \u00b7 Legislative Department",
+      "sourceUrl": "https://legislative.gov.in/constitution-of-india/",
+      "dateLabel": "As on 10 September 2026",
+      "category": "constitution"
+    },
+    {
+      "documentId": "gopalan-1950",
+      "originalFilename": "50a40908add66c47124f773c04a7dcd6621685c2d14707b68aaf64d67cd523be1797403469.pdf",
+      "sha256": "5c292ebc56bb98a721f25961ac5f81aeb96b7d63faab888e63790a170594ec9a",
+      "characters": 565197,
+      "pages": 247,
+      "ingestedAt": "2026-12-16T06:46:54+00:00",
+      "textPath": "corpus/gopalan-1950.txt",
+      "title": "A.K. Gopalan v. State of Madras",
+      "institution": "Supreme Court of India",
+      "sourceUrl": "https://www.sci.gov.in/",
+      "dateLabel": "1950",
+      "category": "judgment"
+    },
+    {
+      "documentId": "maneka-gandhi-1978",
+      "originalFilename": "maneka-gandhi-1978.pdf",
+      "sha256": "1e321f54f9d8372ac5e725a92abc8b61dbd26369f8e5dc2728f59f2cf097f92b",
+      "characters": 579408,
+      "pages": 154,
+      "ingestedAt": "2026-12-16T06:46:59+00:00",
+      "textPath": "corpus/maneka-gandhi-1978.txt",
+      "title": "Maneka Gandhi v. Union of India",
+      "institution": "Supreme Court of India",
+      "sourceUrl": "https://api.sci.gov.in/jonew/judis/5154.pdf",
+      "dateLabel": "25 January 1978",
+      "category": "judgment"
+    },
+    {
+      "documentId": "puttaswamy-2017",
+      "originalFilename": "puttaswamy-2017.pdf",
+      "sha256": "abbbdd515ab42c791f06f36242f72858f3b0dd98e96ebe08fed1370b05f738ab",
+      "characters": 890626,
+      "pages": 547,
+      "ingestedAt": "2026-12-16T06:47:03+00:00",
+      "textPath": "corpus/puttaswamy-2017.txt",
+      "title": "K.S. Puttaswamy v. Union of India (privacy judgment)",
+      "institution": "Supreme Court of India",
+      "sourceUrl": "https://www.sci.gov.in/view-pdf/?diary_no=350712012&type=j&order_date=2017-08-24",
+      "dateLabel": "24 August 2017",
+      "category": "judgment"
+    }
+  ],
+  "generatedAt": "2026-12-16T06:47:03+00:00"
+}
