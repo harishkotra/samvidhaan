@@ -8,6 +8,11 @@ Built for the **SubQ Savant Contextmaxxing Competition** to demonstrate long-con
 
 A historical exhibit, not legal advice.
 
+<img width="1457" height="1002" alt="FireShot Capture 003 - Article 21 · Protection of life and personal liberty · SAMVIDHAN - localhost" src="https://github.com/user-attachments/assets/1bf6d35d-3234-4a70-88a0-619b3e3ae45e" />
+<img width="1457" height="1002" alt="FireShot Capture 004 - SAMVIDHAN — The Constitution Time Machine - localhost" src="https://github.com/user-attachments/assets/4eed25af-6e2c-4a95-99c7-ba385dea6e65" />
+<img width="1457" height="1002" alt="FireShot Capture 005 - SAMVIDHAN — The Constitution Time Machine - localhost" src="https://github.com/user-attachments/assets/52a6d4ac-f99f-485f-9fd1-539e5d4c2136" />
+
+
 ---
 
 ## Why this exists
